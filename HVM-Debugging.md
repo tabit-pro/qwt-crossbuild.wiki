@@ -1,10 +1,10 @@
-= Qubes 4.0 windows debugging =
+# Qubes 4.0 windows debugging #
 
 Advanced guest Windows HVM debugging requires host (win7dbg) and target VM (win7new) configuration. The following text provides instructions to set up debugging with a virtual serial port in the Qubes 4.0 environment.
 
 There are two main issues to be adopted to get all things to work.
 
-== Add a virtual serial port ==
+## Add a virtual serial port ##
 
 Qemu in the stub domain with virtual serial port added in a recommended way (<serial type="pty"/>) fails to start (Could not open '/dev/hvc1': No such device). It seems like a lack of multiple xen consoles support/configuration. The only way that I have found is to attach serial port explicitly to the available console.
 
@@ -26,7 +26,7 @@ $ find . -print0 | cpio --null -ov --format=newc | gzip -9 > ../stubdom-linux-ro
 $ sudo mv ../stubdom-linux-rootfs /usr/lib/xen/boot
 ```
 
-== Connect two consoles ==
+## Connect two consoles ##
 
 Run the following script:
 
