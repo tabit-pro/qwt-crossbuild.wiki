@@ -6,7 +6,7 @@ There are two main issues to be adopted to get all things to work.
 
 ## Add a virtual serial port ##
 
-Qemu in the stub domain with virtual serial port added in a recommended way ('<serial type="pty"/>') fails to start (Could not open '/dev/hvc1': No such device). It seems like a lack of multiple xen consoles support/configuration. The only way that I have found is to attach serial port explicitly to the available console.
+Qemu in the stub domain with virtual serial port added in a recommended way (```<serial type="pty"/>```) fails to start (Could not open '/dev/hvc1': No such device). It seems like a lack of multiple xen consoles support/configuration. The only way that I have found is to attach serial port explicitly to the available console.
 
 1. Unpack stub domain in dom0:
 
