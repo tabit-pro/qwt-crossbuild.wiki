@@ -15,7 +15,7 @@ $ mkdir stubroot
 $ cp /usr/lib/xen/boot/stubdom-linux-rootfs stubroot/stubdom-linux-rootfs.gz
 $ cd stubroot
 $ gunzip stubdom-linux-rootfs.gz
-$ cpio -i -d -H new --no-absolute-filenames < stubdom-linux-rootfs
+$ cpio -i -d -H newc --no-absolute-filenames < stubdom-linux-rootfs
 $ rm stubdom-linux-rootfs
 ```
 2. Edit Init script to remove last loop and to add "-serial /dev/hvc0" to the qemu command line.
